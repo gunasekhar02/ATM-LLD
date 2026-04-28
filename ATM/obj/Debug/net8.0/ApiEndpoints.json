@@ -1,0 +1,76 @@
+[
+  {
+    "ContainingType": "ATM.Controllers.ATMController",
+    "Method": "AuthenticatePin",
+    "RelativePath": "api/ATM/authenticate-pin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pin",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM.Controllers.ATMController",
+    "Method": "CheckBalance",
+    "RelativePath": "api/ATM/check-balance",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM.Controllers.ATMController",
+    "Method": "Deposit",
+    "RelativePath": "api/ATM/deposit",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "amount",
+        "Type": "System.Double",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM.Controllers.ATMController",
+    "Method": "InsertCard",
+    "RelativePath": "api/ATM/insert-card",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cardNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ATM.Controllers.ATMController",
+    "Method": "Withdraw",
+    "RelativePath": "api/ATM/withdraw",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "amount",
+        "Type": "System.Double",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
